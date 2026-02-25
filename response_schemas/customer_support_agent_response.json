@@ -1,0 +1,32 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "699f0351f2b62a5079542f4e",
+  "description": "Handles all customer inquiries across product info, technical support, order/account management, general questions, and complaints. Searches knowledge base to provide accurate answers. When queries exceed scope, provides relevant self-service resources and guides customer to appropriate next steps.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "category": "string",
+    "resources": [
+      {
+        "title": "string",
+        "description": "string",
+        "type": "string"
+      }
+    ],
+    "follow_up_suggestion": "string"
+  },
+  "example_response": {
+    "response": "The main response text to the customer query",
+    "category": "The category of the query: product_info, technical_support, order_account, general, complaint, or out_of_scope",
+    "resources": [
+      {
+        "title": "Title of the resource",
+        "description": "Brief description of the resource",
+        "type": "Type of resource: faq, guide, article, contact, link"
+      }
+    ],
+    "follow_up_suggestion": "A suggested follow-up question or next step for the customer"
+  }
+}

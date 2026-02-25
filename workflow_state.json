@@ -1,0 +1,26 @@
+{
+  "agents": [
+    {
+      "agent_id": "699f0351f2b62a5079542f4e",
+      "agent_name": "Customer Support Agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "699f033ba098de59fa40033e",
+      "rag_name": "customersupportkb657f",
+      "agent_type": "json",
+      "file_output": false,
+      "image_output": false,
+      "voice_output": false
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "699f033ba098de59fa40033e",
+      "rag_name": "customersupportkb657f",
+      "description": "Knowledge base for customer support documentation including product guides, FAQs, troubleshooting manuals, order policies, and complaint procedures"
+    }
+  ]
+}

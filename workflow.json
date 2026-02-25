@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Customer Query", "nodeCategory": "input"},
+    {"id": "support_agent", "type": "Agent", "label": "Customer Support Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Response", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "support_agent"},
+    {"source": "support_agent", "target": "output_node"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "699f0351f2b62a5079542f4e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "699f033ba098de59fa40033e",
+  "schema": {
+    "response": "string - The main response text to the customer query",
+    "category": "string - The category: product_info, technical_support, order_account, general, complaint, or out_of_scope",
+    "resources": "array of {title: string, description: string, type: string} - Self-service resources",
+    "follow_up_suggestion": "string - Suggested follow-up question or next step"
+  }
+}
